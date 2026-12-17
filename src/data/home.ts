@@ -11,6 +11,7 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react";
+import { SEMANA_REGULATEL_2026_CAROUSEL_ITEM } from "./semanaRegulatel2026";
 
 export interface KPIItem {
   value: string;
@@ -195,7 +196,7 @@ export const heroClean = {
 
 /** Hero institucional/editorial: slideshow de imágenes o composición SVG + badge + título + 2 CTAs */
 export const heroInstitucional = {
-  /** Varias URLs = slideshow; imágenes en public/ (orden: 1a → 8a) */
+  /** Varias URLs = slideshow; imágenes en public/ (orden: 1a → 9a) */
   coverImageUrls: [
     "/1a.jpg",
     "/2a.jpg",
@@ -205,6 +206,7 @@ export const heroInstitucional = {
     "/6a.jpg",
     "/7a.jpg",
     "/8a.jpg",
+    "/9a.jpg",
   ] as string[],
   badge: "Presidencia 2026",
   title: "Cooperación regulatoria para una transformación digital",
@@ -247,7 +249,7 @@ export const accessMainItems: AccessMainItem[] = [
   {
     title: "Micrositio Buenas prácticas Power BI",
     shortDescription: "Indicadores internacionales REGULATEL y visualización Power BI (SUTEL).",
-    href: "https://app.powerbi.com/view?r=eyJrIjoiOWM5NWI3YWEtZjk0MC00NDlhLWI0YmYtMDQ4MGQ2OTM1ZTQwIiwidCI6ImVjYzY2NjY1LTFiYjktNDgxOC04YWJjLWE0MDk0Njg5NDE3OCIsImMiOjR9",
+    href: "https://app.powerbi.com/view?r=eyJrIjoiNjgyNTZmMzEtMDgzZS00NDk4LTg1ZWUtY2VjZmIwYzE5N2I1IiwidCI6ImVjYzY2NjY1LTFiYjktNDgxOC04YWJjLWE0MDk0Njg5NDE3OCIsImMiOjR9",
     icon: BookOpen,
   },
   {
@@ -327,8 +329,7 @@ export const heroSlides: HeroSlideItem[] = [
   {
     title: "Cumbre REGULATEL, ASIET y COMTELCA — Conectando el futuro digital de la región",
     subtitle: "PUNTA CANA 2025",
-    imageUrl:
-      "https://www.regulatel.org/sites/default/files/gallery/CUMBRE-REGULATEL-ASIET-COMTELCA-2025-HOME.png",
+    imageUrl: "/images/cumbre-regulatel-asiet-comtelca-2025.png",
     dateFormatted: "11 DICIEMBRE 2025",
     category: "EVENTOS",
     href: "/noticias/cumbre-regulatel-asiet-comtelca",
@@ -432,7 +433,7 @@ export const berecFeatureCards: BerecFeatureCard[] = [
     variant: "tools",
     links: [
       { label: "INDICADORES REGULATEL", href: "https://sutel.go.cr/pagina/indicadores-internacionales-regulatel", external: true },
-      { label: "POWER BI", href: "https://app.powerbi.com/view?r=eyJrIjoiOWM5NWI3YWEtZjk0MC00NDlhLWI0YmYtMDQ4MGQ2OTM1ZTQwIiwidCI6ImVjYzY2NjY1LTFiYjktNDgxOC04YWJjLWE0MDk0Njg5NDE3OCIsImMiOjR9", external: true },
+      { label: "POWER BI", href: "https://app.powerbi.com/view?r=eyJrIjoiNjgyNTZmMzEtMDgzZS00NDk4LTg1ZWUtY2VjZmIwYzE5N2I1IiwidCI6ImVjYzY2NjY1LTFiYjktNDgxOC04YWJjLWE0MDk0Njg5NDE3OCIsImMiOjR9", external: true },
     ],
     buttons: [
       { label: "VER INDICADORES SUTEL", href: "https://sutel.go.cr/pagina/indicadores-internacionales-regulatel", external: true },
@@ -481,45 +482,52 @@ export const featuredSummit = {
 
 /** Items para el carrusel "Cumbres Destacadas" (featured hero con card overlay). Orden exacto del slider. */
 export const featuredCarouselItems = [
+  SEMANA_REGULATEL_2026_CAROUSEL_ITEM,
   {
     id: "cumbre-punta-cana",
     type: "eventos" as const,
     date: "11 de diciembre de 2025",
     title: "Cumbre Regulatel, Asiet, Comtelca",
-    imageUrl: "/images/cumbre-regulatel-asiet-comtelca-2025.png",
+    imageUrl: "/images/cumbre-regulatel-asiet-comtelca-2025-carousel.jpg?v=13",
     href: "/noticias/cumbre-regulatel-asiet-comtelca",
     ctaPrimaryLabel: "Ver Cumbre",
     location: "Punta Cana, Rep. Dom.",
+    imagePosition: "center",
+    imageFit: "cover" as const,
   },
   {
     id: "cumbre-regulatel-prai-2025",
     type: "eventos" as const,
     date: "13 de noviembre 2025",
     title: "Cumbre REGULATEL PRAI 2025",
-    imageUrl: "/images/cumbre-regulatel-prai-2025.jpg",
+    imageUrl: "/images/cumbre-regulatel-prai-2025-carousel.jpg?v=13",
     href: "https://prai.tv/inicio/cumbre-regulatel-prai-2025-reunio-a-reguladores-iberoamericanos-para-fortalecer-la-proteccion-de-la-ninez-en-entornos-digitales/",
     ctaPrimaryLabel: "Leer más",
     location: "Virtual a través de Microsoft Teams",
-    imagePosition: "center 28%",
+    imagePosition: "center",
+    imageFit: "cover" as const,
   },
   {
     id: "berec-eapereg-regulatel",
     type: "eventos" as const,
     date: "5 de marzo de 2025",
     title: "Cumbre cuatrilateral BEREC, EaPeReg, REGULATEL y EMERG",
-    imageUrl: "/images/cumbre-berec-cartagena-2026.jpg",
+    imageUrl: "/images/cumbre-berec-cartagena-2026.jpg?v=4",
     href: "https://www.berec.europa.eu/en/events/four-lateral-berec-eapereg-regulatel-and-emerg-summit-0",
     ctaPrimaryLabel: "Leer más",
     location: "Barcelona, España",
+    imageFit: "cover" as const,
   },
   {
     id: "regulatel-asiet-cartagena-dic-2024",
     type: "eventos" as const,
     date: "DIC 2024",
     title: "REGULATEL - ASIET Cartagena Dic 2024",
-    imageUrl: "/images/cumbre-regulatel-ASIET.jpg",
+    imageUrl: "/images/cumbre-regulatel-ASIET.jpg?v=11",
     href: "https://www.crcom.gov.co/es/noticias/comunicado-prensa/cumbre-regulatel-asiet",
     ctaPrimaryLabel: "Leer más",
+    imagePosition: "center",
+    imageFit: "cover" as const,
   },
   {
     id: "berec-regulatel-bolivia-junio-2025",
@@ -529,5 +537,6 @@ export const featuredCarouselItems = [
     imageUrl: "/images/cumbre-berec-santa-cruz-2024.jpg",
     href: "/noticias/concluye-con-exito-la-historica-cumbre-regulatel-berec-en-bolivia-2024",
     ctaPrimaryLabel: "Leer más",
+    imageFit: "cover" as const,
   },
 ];
